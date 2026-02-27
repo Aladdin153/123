@@ -1,0 +1,13 @@
+<script>
+let str = prompt("Введите свою фамилию");
+let str1 = prompt("Введите свой возраст");
+let str2 = prompt("Введите свой пол");
+
+let result = confirm(str + "\n" + str1 + "\n" + str2 + "\nВсе верно?");
+
+if (result) {
+    alert("Молодец, " + str);
+} else {
+    alert("Ошибка данных!!!");
+}
+</script>

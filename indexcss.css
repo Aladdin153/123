@@ -1,0 +1,48 @@
+/* Блок логотип + заголовок */
+.header {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 15px;
+}
+
+/* Логотип */
+.logo {
+    width: 160px;
+}
+
+/* Заголовок фирмы */
+.title {
+    color: blue;
+    text-align: right;
+}
+
+/* Остальной текст */
+body {
+   
+    color: green;
+    font-style: italic;
+    font-size: 1.1em;
+    background: linear-gradient(to bottom right, #e6f2ff, #ffffff);
+}
+p{
+     text-align: center;
+}
+p1{
+    text-align: left;
+}
+h2{
+     text-align: center;
+}
+
+.car-list ol {
+ margin-left: 100px;
+    text-align: center;
+    display: inline-block;
+}
+
+.car-list ol {
+    list-style-type: square;
+    margin-top: 5px;
+}
